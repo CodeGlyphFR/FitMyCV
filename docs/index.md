@@ -9,7 +9,7 @@
 | Propriété | Valeur |
 |-----------|--------|
 | **Nom** | FitMyCV |
-| **Version** | 1.8.8.3 |
+| **Version** | 1.8.9.0 |
 | **Type** | Application SaaS |
 | **Framework** | Next.js 16.1.1 (App Router) |
 | **Base de données** | PostgreSQL via Prisma 6 |
