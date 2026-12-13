@@ -62,7 +62,9 @@ jobs:
         if: github.event.action == 'opened' || github.event.action == 'reopened'
         run: |
           echo "📦 Cloning production database to staging..."
-          pg_dump fitmycv_prod > /tmp/prod_sync.sql
+          # --no-owner/--no-privileges : la prod appartient au rôle fitmycv, la copie de pré-prod
+          # doit appartenir au rôle qui la restaure (erickdesmet, utilisé par le conteneur de pré-prod)
+          pg_dump --no-owner --no-privileges fitmycv_prod > /tmp/prod_sync.sql
 
           psql -c "SELECT pg_terminate_backend(pid) FROM pg_stat_activity WHERE datname = 'fitmycv_release' AND pid <> pg_backend_pid();" postgres || true
           dropdb --if-exists fitmycv_release
