@@ -119,6 +119,7 @@
         "pdfConversionFailed": "Unable to convert the PDF to images.",
         "pdfNoPages": "The PDF contains no pages.",
         "gptExtractionFailed": "ChatGPT could not extract CV information",
+        "notACv": "This document doesn't look like a CV (no experience, education or project found). Please check you selected the right file.",
         "openaiKeyMissing": "OpenAI API key is missing",
         "openaiQuotaExceeded": "OpenAI quota exceeded. Check your billing.",
         "invalidCvFormat": "Invalid CV format",
